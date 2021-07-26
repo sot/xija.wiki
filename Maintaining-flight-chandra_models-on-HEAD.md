@@ -1,5 +1,3 @@
-# Maintaining flight chandra_models repository on HEAD
-
 A key point is that latest tag in the local repo (by date) is considered the release by default.
 This means that while the chandra_models repo should have all branches (e.g. an open PR that ACIS wants to use for review), 
 but NOT all tags. In particular `fetch origin --tag` will get preview tags and potentially cause exceptions because
