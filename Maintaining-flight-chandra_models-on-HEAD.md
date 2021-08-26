@@ -10,7 +10,7 @@ as a sanity check to the code below).
 
 ## Update HEAD Ska3 data
 
-On HEAD in Ska3:
+On HEAD in Ska3 as aca user with bash:
 
 ```
 version=`python -c 'from xija.get_model_spec import get_github_version; print(get_github_version())'`
