@@ -10,10 +10,10 @@ as a sanity check to the code below).
 
 ## Update HEAD Ska3 data
 
-On HEAD in Ska3 as aca user with bash:
+On HEAD in Ska3 as aca user with tcsh:
 
 ```
-version=`python -c 'from xija.get_model_spec import get_github_version; print(get_github_version())'`
+set version=`python -c 'from xija.get_model_spec import get_github_version; print(get_github_version())'`
 echo $version
 
 cd /proj/sot/ska/data/chandra_models
