@@ -1,0 +1,1 @@
+See https://github.com/sot/xija/wiki/Maintaining-flight-chandra_models-on-HEAD-and-GRETA
