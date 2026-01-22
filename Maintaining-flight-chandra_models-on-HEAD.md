@@ -28,3 +28,24 @@ git log
 # Confirm other branches / commits
 git log --graph --pretty=oneline --all
 ```
+
+## Update GRETA ska3 data
+
+On GRETA chimchim in Ska3 as SOT user with tcsh, repeat the same process.
+
+```
+set version=`python -c 'from xija.get_model_spec import get_github_version; print(get_github_version())'`
+echo $version
+
+cd /proj/sot/ska/data/chandra_models
+
+git fetch origin --no-tag
+git fetch origin --no-tag refs/tags/${version}:refs/tags/${version}
+git checkout ${version}
+
+# Confirm expected version tag
+git log
+
+# Confirm other branches / commits
+git log --graph --pretty=oneline --all
+```
